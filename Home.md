@@ -12,7 +12,7 @@ It manages the following aspects:
 
 
 # In what situation should you install this extension?
-When your  application uses **Gosu**, especially manual links   and you want to compute transactions .
+When your  application uses **Gosu**, especially need to capture below listed Gosu objects and links.
 
 ## Use cases
 

@@ -12,7 +12,7 @@ It manages the following aspects:
 
 
 # In what situation should you install this extension?
-When your  application uses **Gosu**, especially  and you want to compute transactions.
+When your  application uses **Gosu**, especially manual links   and you want to compute transactions .
 
 ## Use cases
 
@@ -59,9 +59,9 @@ the extension will work both at analysis level (during UA analysis) as well as a
 
 
 ## Analysis processing
-gosu
+Gosu
 Analysis will be conducted as follow:       
-* The UA analyzer will run on the selected source code, and gosu extension will be called to process the basic gosu language types.
+* The UA analyzer will run on the selected source code, and Gosu extension will be called to process the basic Gosu language types.
   * 
 ## Checks to be performed upon analysis
 
@@ -76,8 +76,6 @@ Following Warning message is harmless (and expected): you should ignore them
   * Objects created will be reported in the log. The AU content will also reflect this.
     
 Sample AU content:
-
-<insert screen-shot of CMS AU content with specific object types created>
 
 
 # What results can you expect?

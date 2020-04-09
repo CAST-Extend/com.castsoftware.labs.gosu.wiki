@@ -1,10 +1,10 @@
-Welcome to the com.castsoftware.labs.gosu wiki!
+Welcome to the com.castsoftware.labs.Gosu wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
 
 # Introduction
-This extension adds support for **gosu** .gs file.
+This extension adds support for **Gosu** .gs file.
 It manages the following aspects:
 * Create objects and links for the following 
 * Parse ***.gs**  file
@@ -12,7 +12,7 @@ It manages the following aspects:
 
 
 # In what situation should you install this extension?
-When your  application uses **gosu**, especially  and you want to compute transactions.
+When your  application uses **Gosu**, especially  and you want to compute transactions.
 
 ## Use cases
 
@@ -23,17 +23,17 @@ This extension provides the following support:
 * **Quality**: a green tick indicates that a minimum set of Quality Rules exists
 
 
-# gosu  versions compatibility
+# Gosu  versions compatibility
 
-This extension is compatible with following versions of gosu :
+This extension is compatible with following versions of Gosu :
 
-| gosu version   | Supported | Comment |
+| Gosu version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
  1.7 +
 
 # CAST AIP compatibility
 
-This extension is compatible with all AIP versions from 7.3.6 to 8.2.7, 8.3.0 and will be also in future versions.
+This extension is compatible with all AIP versions from 8.3.3 + and will be also in future versions.
 It relies on Extension SDK API, and comes with its own AIP upgrade (backward compatible)
 
 # Supported DBMS servers

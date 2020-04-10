@@ -90,6 +90,18 @@ Sample AU content:
 
 Custom objects will be created in Analysis Service as follow:
 
+## List of custom objects
+| ID              | icon     | Custom object type                | 
+| ----------------|:--------:|:----------------------------------|
+| _**2077004**_   |          | Gosu Package                      |
+| _**2077005**_   |          | Gosu uses                         |
+| _**2077006**_   |          | Gosu class                        |
+| _**2077007**_   |          | Gosu interface                    |
+| _**2077008**_   |          | Gosu constructors method          |
+| _**2077009**_   |          | Gosu function                     |
+| _**2077010**_   |          | Gosu property                     |
+| _**2077011**_   |          | Gosu variable                     |
+                      
 
 
 ## List of links between custom objects

@@ -8,11 +8,19 @@ This extension adds support for **Gosu** .gs file.
 It manages the following aspects:
 * Create objects and links for the following 
 * Parse ***.gs**  file
-  - generates Package,  uses,  class, interface, method, function ,  property and variable 
-
-
+It manages the following aspects:
+* Create objects and links for the following Gosu specification:
+  - @package, 
+  - @uses, 
+  - @class, 
+  - @interface, 
+  - @method, 
+  - @function, 
+  - @property, 
+  - @Static variable
+  
 # In what situation should you install this extension?
-When your  application uses **Gosu**, especially need to capture below listed Gosu objects and links.
+This extension is client specific User community extension,  When your  application uses **Gosu**, and has **.gs** file especially need to capture listed objects and links.
 
 ## Use cases
 

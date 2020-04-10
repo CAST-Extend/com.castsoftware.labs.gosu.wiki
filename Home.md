@@ -37,11 +37,11 @@ This extension provides the following support:
 
 # Gosu  versions compatibility
 
-This extension is compatible with following versions of Gosu :
+This extension is compatible with following versions of Spring Integration:
 
 | Gosu version   | Supported | Comment |
 | -----------------------------|:---------:|:--------|
- 1.7 +
+| Gosu 1.7+      |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |   |
 
 # CAST AIP compatibility
 

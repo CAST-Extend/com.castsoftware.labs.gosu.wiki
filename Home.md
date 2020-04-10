@@ -54,7 +54,8 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 # Configuration instructions
 
-Once registered (Manage Extension with Server Manager), this extension is integrated to the normal process of a gosu analysis.
+Once registered (Manage Extension with Server Manager), this extension need manual add UA analysis unit  to  process  gosu analysis.
+![](https://github.com/CAST-Extend/com.castsoftware.labs.gosu/blob/master/uaunit.png)
 
 * Save settings
 

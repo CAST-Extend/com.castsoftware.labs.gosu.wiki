@@ -111,7 +111,7 @@ Custom objects will be created in Analysis Service as follow:
 
 ## Sample graphical view in Enlighten
 
-<Insert here a representative GV depicting the custom objects created and their links with Java methods>
+https://github.com/CAST-Extend/com.castsoftware.labs.gosu/blob/master/Gosuenpic.png
 
 
 ## List of quality rules 

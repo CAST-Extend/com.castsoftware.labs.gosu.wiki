@@ -91,7 +91,7 @@ Following Warning message is harmless (and expected): you should ignore them
   * Objects created will be reported in the log. The AU content will also reflect this.
     
 Sample AU content:
-
+![](https://github.com/CAST-Extend/com.castsoftware.labs.gosu/blob/master/gosudeploy.png)
 
 # What results can you expect?
 

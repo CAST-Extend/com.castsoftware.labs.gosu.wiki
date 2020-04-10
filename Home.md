@@ -107,7 +107,13 @@ Custom objects will be created in Analysis Service as follow:
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| calllink        | <aType>         |  <aType>        |  <explain the criteria for link creation >                      |
+| calllink        | Gosu Package    |  Gosu uses        |                       |
+| calllink        | Gosu Package    |  Gosu class       |                       |
+| calllink        | Gosu Package    |  Gosu interface   |                       |
+| calllink        | Gosu class      |  Gosu method      |                       |
+| calllink        | Gosu class      |  Gosu function    |                       |
+
+
 
 ## Sample graphical view in Enlighten
 

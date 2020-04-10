@@ -126,9 +126,10 @@ none
 
 # Limitations and potential enhancements
 
-Limitation support for only Gosu *.gs file 
+Limitation  Gosu *.gs file only
 
-Below Gosu file extension not supported by current extension.
+Below Gosu file extension are not supported by current extension.
+
 •	Program (.gsp files)
 •	Enhancement (*.gsx files)
 •	Template (*.gst files)

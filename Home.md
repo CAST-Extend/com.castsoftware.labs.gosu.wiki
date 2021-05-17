@@ -151,6 +151,6 @@ Below Gosu file extension are not supported by current extension.
 ## Version 1.0.0 Release Notes
 *  First public version
 
-## Version 1.0.0 Release Notes
+## Version 1.0.1 Release Notes
 *  Update GUID calculation logic
 

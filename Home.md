@@ -1,4 +1,4 @@
-Welcome to the com.castsoftware.labs.Gosu wiki!
+Welcome to the com.castsoftware.labs.gosu wiki!
 
 >Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
 The extension is published under GNU LGPL v3 open source license
@@ -52,11 +52,9 @@ It relies on Extension SDK API, and comes with its own AIP upgrade (backward com
 
 This extension is compatible with the following DBMS servers (hosting the Analysis Service):
 
-This extension is compatible with the following DBMS servers (hosting the Analysis Service):
-
-| CAST AIP release       | CSS2 | Oracle | Microsoft |
+| CAST AIP release       | CSS3 | CSS4 | PG on Linux|
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 # Configuration instructions
 
